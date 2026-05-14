@@ -1,0 +1,4 @@
+May 06 07:59:25 server sshd[1234]: Accepted password for alice from 192.168.1.5 port 52841 ssh2
+May 14 23:04:18 server sshd[1000]: Failed password for bob from 192.168.1.5 port 52000 ssh2
+May 14 23:04:18 server sshd[1001]: Failed password for bob from 192.168.1.5 port 52001 ssh2
+May 14 23:04:18 server sshd[1002]: Accepted password for bob from 192.168.1.5 port 52002 ssh2

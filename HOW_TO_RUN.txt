@@ -1,0 +1,56 @@
+======================================================
+  CryptoDefense SOC — HOW TO RUN
+======================================================
+
+STEP 1 — Install Python packages (ONE TIME ONLY)
+-------------------------------------------------
+Open Command Prompt / Terminal:
+
+  pip install flask flask-cors pycryptodome numpy
+
+STEP 2 — Start the server
+--------------------------
+  cd cryptodefense
+  python app.py
+
+STEP 3 — Open browser
+----------------------
+  http://127.0.0.1:5000
+
+Keep the terminal OPEN while using the dashboard.
+
+======================================================
+  WHAT IP TO GIVE TEACHER
+======================================================
+
+Same computer:       http://127.0.0.1:5000
+
+Different computer (same WiFi):
+  Windows: run "ipconfig" → find IPv4 Address
+  Mac:     run "ifconfig" → find inet
+  Use:     http://192.168.x.x:5000
+
+======================================================
+  DEMO ORDER FOR TEACHER
+======================================================
+
+1. Overview tab    → shows 10 charts + stats
+2. Blind Sig tab   → Generate Keys → Issue Credential → Verify
+3. Anomaly tab     → click Brute Force / Slow Scan → see z-scores
+4. Pipeline tab    → Issue + Authenticate (full flow)
+5. Log Analysis    → Load Sample → Parse & Analyse (fingerprints)
+6. Live Monitor    → Start Watching → click "Brute Force" inject
+                     → 12 red lines appear LIVE → red BLOCK alert
+
+======================================================
+  PROJECT STRUCTURE
+======================================================
+
+cryptodefense/
+  app.py            - Flask server (all logic)
+  requirements.txt  - pip packages
+  HOW_TO_RUN.txt    - this file
+  static/
+    index.html      - full dashboard (6 pages)
+
+======================================================
